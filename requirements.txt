@@ -1,0 +1,13 @@
+# Python 3.8, torch 1.10.1 / torchvision 0.11.2에서 테스트 (논문: PyTorch 1.12 + CUDA 11.3).
+# 더 최신 버전에서도 동작합니다.
+torch>=1.10
+torchvision>=0.11
+ultralytics>=8.0.115
+numpy
+pandas
+scikit-learn
+scikit-image
+opencv-python
+Pillow
+matplotlib
+tqdm
